@@ -55,7 +55,7 @@ Territory Maker has first-class support for **[New World Scheduler](https://neww
 - **KML export** — export all polygons at once, per folder, or per polygon from the layer panel; supports copy to clipboard and `.kml` download
 - **NWS CSV import/export** — import a NWS-exported CSV file to load territory boundaries alongside all NWS metadata (TerritoryID, Category, Number, Suffix, etc.); edit boundaries freely (split, merge, vertex edit); export a new NWS-compatible CSV with updated boundaries; a suppression report (CSV + Excel) is generated automatically for merge operations to track territories to delete or cross-check in NWS
 - **Group recolor** — click the color dot on any folder header to change the color of all polygons in that folder at once (fill overlay + border)
-- **Encrypted local key storage** — your Google Maps API key is encrypted with AES-GCM 256-bit and stored in `localStorage` using a device-derived key (no password required)
+- **Local key storage** — your Google Maps API key stays in `localStorage`, obfuscated with a key derived from browser properties. This prevents casual reading; it does not protect against anyone or any script with access to the browser
 - **No backend** — everything runs in your browser; no data is sent to any server other than Google Maps APIs
 - **Desktop & mobile** — optimised for desktop (mouse + keyboard) and fully usable on phones and tablets via the responsive toolbar layout
 
@@ -345,7 +345,7 @@ src/
     documentation.astro   Full documentation: usage tutorial + API key guide
     faq.astro             FAQ page (15 questions, FAQPage schema for SEO)
   components/
-    ApiKeyManager.ts      AES-GCM encryption / localStorage
+    ApiKeyManager.ts      AES-GCM obfuscation / localStorage
     MapController.ts      Map init, markers, polylines, multi-polygon, groups, snap, drag-edit, vertex edit, split, merge, undo stack, NWS metadata, group recolor
     SegmentRouter.ts      Directions API or straight-line routing
     KmlExporter.ts        KML Polygon XML construction + multi-polygon export + download

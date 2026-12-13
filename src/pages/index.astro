@@ -15,7 +15,7 @@ import Analytics from "../components/Analytics.astro";
     <title>Territory Maker — Tracez et exportez vos territoires en KML</title>
     <meta
       name="description"
-      content="Outil web client-side pour délimiter des territoires sur Google Maps : tracé routier ou vol d'oiseau, gestion multi-polygones, import/export KML. Sans tracking, clé API chiffrée localement. Open source MIT."
+      content="Outil web client-side pour délimiter des territoires sur Google Maps : tracé routier ou vol d'oiseau, gestion multi-polygones, import/export KML. Sans tracking, clé API conservée dans le navigateur. Open source MIT."
     />
     <meta name="author" content="Paddaone" />
     <meta
@@ -65,14 +65,14 @@ import Analytics from "../components/Analytics.astro";
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Web Browser",
         "url": "https://territory.paddaone.com",
-        "description": "Outil web client-side pour délimiter des territoires géographiques sur Google Maps. Combine segments routiers (Google Directions API) et lignes droites. Gestion multi-polygones avec dossiers, import/export KML vers Google Earth et QGIS. Clé API chiffrée localement (AES-GCM 256-bit). Zéro tracking, zéro backend.",
+        "description": "Outil web client-side pour délimiter des territoires géographiques sur Google Maps. Combine segments routiers (Google Directions API) et lignes droites. Gestion multi-polygones avec dossiers, import/export KML vers Google Earth et QGIS. Clé API conservée dans le navigateur. Zéro tracking, zéro backend.",
         "featureList": [
           "Tracé routier via Google Directions API",
           "Tracé en ligne droite (vol d'oiseau)",
           "Gestion multi-polygones et dossiers",
           "Import et export KML",
           "Compatibilité Google Earth et QGIS",
-          "Chiffrement local AES-GCM 256-bit",
+          "Clé API conservée dans le navigateur",
           "Sans tracking publicitaire",
           "100% client-side",
           "Open source MIT"
@@ -336,8 +336,8 @@ import Analytics from "../components/Analytics.astro";
                 <div class="lp-feature-text">
                   <h3 class="lp-feature-title">Persistence Isolée</h3>
                   <p class="lp-feature-desc">
-                    La clé API est chiffrée AES-GCM 256 bits dans le
-                    localStorage. Elle ne quitte jamais votre navigateur.
+                    La clé API reste dans le localStorage, sous une forme
+                    masquée. Elle ne quitte jamais votre navigateur.
                   </p>
                 </div>
               </div>

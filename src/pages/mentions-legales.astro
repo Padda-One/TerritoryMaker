@@ -591,7 +591,9 @@ import Analytics from "../components/Analytics.astro";
                 <p>
                   En mode clé partagée, la clé est gérée côté serveur. En mode
                   clé personnelle, votre clé Google Maps API est stockée
-                  uniquement dans votre navigateur, chiffrée AES-GCM 256 bits.
+                  uniquement dans votre navigateur, sous une forme masquée. Ce
+                  masquage évite une lecture directe ; il ne protège pas la clé
+                  contre une personne ou un script ayant accès à votre navigateur.
                   Elle n'est jamais transmise à l'éditeur ni à un tiers.
                 </p>
               </div>

@@ -281,8 +281,10 @@ import Analytics from "../components/Analytics.astro";
               <div class="step-body">
                 <ul class="step-list">
                   <li>
-                    La clé est chiffrée en <strong>AES-GCM 256 bits</strong> avant
-                    d'être sauvegardée dans le <code>localStorage</code> de votre navigateur
+                    La clé est enregistrée sous une forme masquée dans le
+                    <code>localStorage</code> de votre navigateur : cela évite une
+                    lecture directe, sans la protéger contre une personne ou un
+                    script ayant accès à ce navigateur
                   </li>
                   <li>
                     Elle n'est <strong>jamais envoyée</strong> à un serveur — tout

@@ -12,7 +12,7 @@ Territory Maker est une application web 100% client-side (aucun backend) permett
 
 - **Zéro tracking** : aucun cookie, aucun analytics, aucune donnée collectée
 - **Exécution locale** : tout le traitement se fait dans le navigateur de l'utilisateur
-- **Clé API chiffrée** : stockée localement via AES-GCM 256-bit (Web Crypto API natif)
+- **Clé API locale** : conservée dans le navigateur sous une forme masquée (pas une protection contre un accès au navigateur)
 - **Open source MIT** : code source entièrement auditable sur GitHub
 
 ## Fonctionnalités principales
@@ -32,7 +32,7 @@ Territory Maker est une application web 100% client-side (aucun backend) permett
 - Cartographie : Google Maps JavaScript API + Leaflet/OpenStreetMap
 - Routage : Google Directions API (clé utilisateur requise)
 - Géospatial : Turf.js
-- Chiffrement : Web Crypto API (AES-GCM 256-bit)
+- Masquage de la clé stockée : Web Crypto API
 - CSS : Tailwind CSS v4 + thème Catppuccin Macchiato
 - Hébergement : Cloudflare Pages
 
@@ -42,7 +42,7 @@ L'utilisateur doit fournir sa propre clé API Google Maps avec les APIs suivante
 - Maps JavaScript API
 - Directions API
 
-La clé est stockée chiffrée localement dans le navigateur et n'est jamais transmise à un tiers.
+La clé est conservée sous une forme masquée dans le navigateur et n'est jamais transmise à un tiers.
 
 ## Liens
 

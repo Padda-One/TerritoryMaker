@@ -2,6 +2,7 @@
  * ApiKeyManager — AES-GCM 256-bit encryption of the Google Maps API key,
  * stored in localStorage. The encryption key is derived with PBKDF2 from a
  * lightweight device fingerprint so no user-supplied password is needed.
+ * This is obfuscation, not protection: any script on the page can derive the key.
  */
 
 const STORAGE_KEY = "tm_api_key";
