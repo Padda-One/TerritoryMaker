@@ -52,7 +52,7 @@ function orsErrorMessage(code: number, fallback: string): string {
   return ORS_ERROR_MESSAGES[code] ?? `Erreur de calcul d'itinéraire (code ${code}) : ${fallback}`;
 }
 
-const ORS_BASE_URL = "https://api.openrouteservice.org/v2/directions";
+const ORS_BASE_URL = "https://api.heigit.org/openrouteservice/v2/directions";
 
 /**
  * Resolves a segment from `from` to `to`.
