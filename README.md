@@ -237,7 +237,7 @@ Before exporting the CSV, if any merges were performed, a modal shows the list o
 
 ### Prerequisites
 
-- [Node.js](https://nodejs.org/) 22.12 or later (see `engines` in `package.json`)
+- [Node.js](https://nodejs.org/) 22.23.4 or later (see `engines` in `package.json`)
 - [pnpm](https://pnpm.io/) 12 — pinned by `packageManager: pnpm@12.6.0` (enable via [Corepack](https://nodejs.org/api/corepack.html))
 - No API key required for default OSM+ORS mode. A Google Maps API key (**Maps JavaScript API**) is only needed if you want to use Google Maps as the display layer or Google Directions for routing.
 
